@@ -3,7 +3,34 @@ import { SETUP_GUIDE_PATH } from "./setup-guide";
 
 export const SITE_NAME = "goog";
 
-export const SITE_TITLE = "goog: Google Workspace from your terminal";
+export const SITE_URL = "https://goog.sainytk.com";
+
+export const SITE_AUTHOR = "SainyTK";
+
+export const SITE_KEYWORDS = [
+  "goog",
+  "Google Workspace CLI",
+  "Google Drive CLI",
+  "Google Docs CLI",
+  "Google Sheets CLI",
+  "Gmail CLI",
+  "Google Calendar CLI",
+  "Google Slides CLI",
+  "multiple Google accounts",
+  "Claude Code",
+  "AI agents",
+  "command line",
+];
+
+export const OG_IMAGE = {
+  url: "/og.png",
+  width: 1200,
+  height: 630,
+  alt: "goog: Google Workspace from your terminal",
+};
+
+export const SITE_TITLE =
+  "goog: Google Workspace CLI for every account you use";
 
 export const SITE_DESCRIPTION =
   "An open-source CLI for Drive, Docs, Sheets, Slides, Calendar and Gmail across every Google account you use. Built for power users and AI agents.";

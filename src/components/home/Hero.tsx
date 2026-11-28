@@ -59,7 +59,7 @@ export function Hero() {
       </div>
       <div className="relative mt-10 [mask-image:linear-gradient(to_bottom,transparent,black_18%,black_82%,transparent)]">
         <Image
-          src="/goog-cli-wallpaper.png"
+          src="/goog-cli-wallpaper.webp"
           alt="The goog terminal logo floating among Gmail, Docs, Drive, Sheets and Slides icons, with a robot and a friendly character typing on laptops"
           width={2172}
           height={724}

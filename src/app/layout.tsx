@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { JetBrains_Mono, Nunito } from "next/font/google";
 import { SiteFooter, SiteHeader } from "@/components/layout";
-import { SITE_DESCRIPTION, SITE_TITLE } from "@/constants";
+import { rootMetadata } from "@/lib/metadata";
 import "./globals.css";
 
 const nunito = Nunito({
@@ -14,15 +14,7 @@ const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  title: SITE_TITLE,
-  description: SITE_DESCRIPTION,
-  openGraph: {
-    title: SITE_TITLE,
-    description: SITE_DESCRIPTION,
-    images: ["/goog-cli-wallpaper.png"],
-  },
-};
+export const metadata: Metadata = rootMetadata;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (

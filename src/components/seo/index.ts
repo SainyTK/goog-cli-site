@@ -1,0 +1,1 @@
+export { SoftwareJsonLd } from "./SoftwareJsonLd";
