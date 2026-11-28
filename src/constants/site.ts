@@ -1,0 +1,60 @@
+import type { InstallOption, NavLink, SetupStep } from "@/types";
+
+export const SITE_NAME = "goog";
+
+export const SITE_TITLE = "goog: Google Workspace from your terminal";
+
+export const SITE_DESCRIPTION =
+  "An open-source CLI for Drive, Docs, Sheets, Slides, Calendar and Gmail across every Google account you use. Built for power users and AI agents.";
+
+export const REPO_URL = "https://github.com/SainyTK/goog-cli";
+
+export const RELEASES_URL = `${REPO_URL}/releases`;
+
+export const README_SETUP_URL = `${REPO_URL}#google-cloud-console-setup-guide`;
+
+export const VISION_URL = `${REPO_URL}/blob/main/VISION.md`;
+
+export const NAV_LINKS: NavLink[] = [
+  { href: "#accounts", label: "Accounts" },
+  { href: "#demos", label: "Demos" },
+  { href: "#apps", label: "Apps" },
+  { href: "#agents", label: "Agents" },
+  { href: "#whats-new", label: "What's new" },
+  { href: "#install", label: "Install" },
+];
+
+export const INSTALL_OPTIONS: InstallOption[] = [
+  {
+    id: "unix",
+    label: "macOS / Linux",
+    command:
+      "curl -fsSL https://raw.githubusercontent.com/SainyTK/goog-cli/main/install.sh | sh",
+  },
+  {
+    id: "windows",
+    label: "Windows",
+    command:
+      "irm https://raw.githubusercontent.com/SainyTK/goog-cli/main/install.ps1 | iex",
+  },
+  {
+    id: "skill",
+    label: "Agent skill",
+    command: "npx skills add SainyTK/goog-cli",
+  },
+];
+
+export const SETUP_STEPS: SetupStep[] = [
+  {
+    title: "Add your OAuth app",
+    command: "goog auth setup --client-secret-file client_secret.json",
+  },
+  {
+    title: "Log in to each account once",
+    command: "goog auth login",
+  },
+  {
+    title: "Work across all of them",
+    command: "goog drive ls --limit 20",
+  },
+];

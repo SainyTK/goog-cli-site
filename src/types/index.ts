@@ -1,0 +1,39 @@
+export type { Account, AccountId } from "./account";
+export type { AppId, WorkspaceApp } from "./app";
+export type {
+  AgentTrait,
+  InstallOption,
+  NavLink,
+  Release,
+  SetupStep,
+} from "./content";
+export type {
+  AccountProbe,
+  DemoFrame,
+  DemoScript,
+  DemoStep,
+  EntryStatus,
+  ProbeAttempt,
+  ProbeReason,
+  TerminalEntry,
+  TerminalSurface,
+  VisibleEntry,
+} from "./demo";
+export type {
+  CalendarEvent,
+  CalendarScene,
+  DocBlock,
+  DocBlockKind,
+  DocCard,
+  DocMark,
+  DocSegment,
+  DocsScene,
+  DriveFile,
+  DriveFileKind,
+  DriveScene,
+  GmailScene,
+  MailItem,
+  SheetRow,
+  SheetsScene,
+  WorkspaceScene,
+} from "./workspace";
