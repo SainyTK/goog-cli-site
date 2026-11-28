@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { JetBrains_Mono, Nunito } from "next/font/google";
+import { SiteFooter, SiteHeader } from "@/components/layout";
 import { SITE_DESCRIPTION, SITE_TITLE } from "@/constants";
 import "./globals.css";
 
@@ -29,7 +30,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${nunito.variable} ${jetbrainsMono.variable} antialiased`}
     >
-      <body className="min-h-dvh">{children}</body>
+      <body className="flex min-h-dvh flex-col">
+        <SiteHeader />
+        <main className="flex-1">{children}</main>
+        <SiteFooter />
+      </body>
     </html>
   );
 }

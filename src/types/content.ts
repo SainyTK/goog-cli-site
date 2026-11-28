@@ -1,4 +1,5 @@
 import type { AppId } from "./app";
+import type { DemoScript } from "./demo";
 
 export type InstallOption = {
   id: string;
@@ -6,11 +7,20 @@ export type InstallOption = {
   command: string;
 };
 
+export type ReleaseChange = {
+  title: string;
+  body: string;
+  commands?: string[];
+};
+
 export type Release = {
   version: string;
   date: string;
-  app?: AppId;
-  headline: string;
+  apps: AppId[];
+  title: string;
+  summary: string;
+  changes: ReleaseChange[];
+  demo?: DemoScript;
 };
 
 export type AgentTrait = {

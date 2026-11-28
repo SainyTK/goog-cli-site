@@ -9,11 +9,13 @@ export { AGENT_TRAITS } from "./agents";
 export { APP_HOSTS, APP_NAMES, WORKSPACE_APPS } from "./apps";
 export { GOOGLE_COLORS, TERMINAL_COLORS } from "./colors";
 export { MULTI_ACCOUNT_DEMO, SHOWCASE_DEMOS } from "./demos";
-export { LATEST_RELEASE, RELEASES } from "./releases";
+export { HOME_RELEASE_COUNT, LATEST_RELEASE, RELEASES } from "./releases";
 export {
   INSTALL_OPTIONS,
   NAV_LINKS,
   README_SETUP_URL,
+  RELEASE_NOTES_LABEL,
+  RELEASE_NOTES_PATH,
   RELEASES_URL,
   REPO_URL,
   SETUP_STEPS,

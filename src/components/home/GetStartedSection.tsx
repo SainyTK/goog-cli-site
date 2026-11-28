@@ -1,7 +1,7 @@
 import { SkyBackdrop } from "@/components/brand";
+import { CommandLine } from "@/components/code";
 import { Section } from "@/components/layout";
 import { README_SETUP_URL, SETUP_STEPS } from "@/constants";
-import { CommandLine } from "./CommandLine";
 import { InstallCard } from "./InstallCard";
 
 export function GetStartedSection() {

@@ -1,6 +1,6 @@
+import { CommandLine } from "@/components/code";
 import { Section } from "@/components/layout";
 import { AGENT_TRAITS, INSTALL_OPTIONS } from "@/constants";
-import { CommandLine } from "./CommandLine";
 
 const SKILL_OPTION = INSTALL_OPTIONS.find((option) => option.id === "skill");
 

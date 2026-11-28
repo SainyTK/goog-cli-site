@@ -5,6 +5,7 @@ export type {
   InstallOption,
   NavLink,
   Release,
+  ReleaseChange,
   SetupStep,
 } from "./content";
 export type {
@@ -32,6 +33,7 @@ export type {
   DriveFileKind,
   DriveScene,
   GmailScene,
+  MailDraft,
   MailItem,
   SheetRow,
   SheetsScene,

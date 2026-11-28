@@ -1,8 +1,15 @@
-import { ChevronRight, HardDrive, Plus, Users } from "lucide-react";
+import { ChevronRight, HardDrive, Plus, Server, Users } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { Fragment } from "react";
+import { cn } from "@/lib/utils";
 import type { DriveScene } from "@/types";
 import { DriveFileIcon } from "./DriveFileIcon";
+
+const DRIVE_SECTIONS = [
+  { label: "My Drive", icon: HardDrive },
+  { label: "Shared drives", icon: Server },
+  { label: "Shared with me", icon: Users },
+];
 
 type DriveViewProps = {
   scene: DriveScene;
@@ -16,14 +23,19 @@ export function DriveView({ scene }: DriveViewProps) {
           <Plus className="size-3.5" />
           New
         </div>
-        <div className="flex items-center gap-2.5 rounded-full bg-[#c2e7ff] px-3 py-1.5 font-bold text-slate-800 text-xs">
-          <HardDrive className="size-3.5" />
-          My Drive
-        </div>
-        <div className="flex items-center gap-2.5 whitespace-nowrap px-3 py-1.5 text-slate-700 text-xs">
-          <Users className="size-3.5 shrink-0" />
-          Shared with me
-        </div>
+        {DRIVE_SECTIONS.map((section) => (
+          <div
+            key={section.label}
+            className={cn(
+              "flex items-center gap-2.5 whitespace-nowrap rounded-full px-3 py-1.5 text-slate-700 text-xs",
+              section.label === scene.trail[0] &&
+                "bg-[#c2e7ff] font-bold text-slate-800",
+            )}
+          >
+            <section.icon className="size-3.5 shrink-0" />
+            {section.label}
+          </div>
+        ))}
       </aside>
       <div className="m-2 flex min-w-0 flex-1 flex-col overflow-hidden rounded-2xl bg-white sm:ml-0">
         <div className="flex items-center gap-1 px-4 pt-4 pb-3 text-base text-slate-800">
@@ -63,6 +75,16 @@ export function DriveView({ scene }: DriveViewProps) {
               <span className="flex min-w-0 items-center gap-2.5 font-medium text-slate-800">
                 <DriveFileIcon kind={file.kind} />
                 <span className="truncate">{file.name}</span>
+                {file.note && (
+                  <motion.span
+                    key={file.note}
+                    initial={{ opacity: 0, scale: 0.8 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    className="shrink-0 rounded-full bg-[#e8f0fe] px-2 py-0.5 font-semibold text-[#1a73e8] text-[10px]"
+                  >
+                    {file.note}
+                  </motion.span>
+                )}
               </span>
               <span className="text-slate-500">{file.modified}</span>
             </motion.div>

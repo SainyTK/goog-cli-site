@@ -9,6 +9,14 @@ export type MailItem = {
   highlighted?: boolean;
 };
 
+export type MailDraft = {
+  to: string;
+  cc?: string;
+  subject: string;
+  body: string[];
+  attachments: string[];
+};
+
 export type DocMark = "inserted" | "deleted" | "commented";
 
 export type DocSegment = {
@@ -59,6 +67,7 @@ export type DriveFile = {
   name: string;
   kind: DriveFileKind;
   modified: string;
+  note?: string;
 };
 
 type SceneBase = {
@@ -70,6 +79,7 @@ export type GmailScene = SceneBase & {
   app: "gmail";
   label: string;
   messages: MailItem[];
+  draft?: MailDraft;
 };
 
 export type DocsScene = SceneBase & {
@@ -83,6 +93,7 @@ export type SheetsScene = SceneBase & {
   app: "sheets";
   title: string;
   tab: string;
+  tabs?: string[];
   columns: string[];
   rows: SheetRow[];
   boldHeader?: boolean;

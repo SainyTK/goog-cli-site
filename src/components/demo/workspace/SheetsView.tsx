@@ -94,9 +94,24 @@ export function SheetsView({ scene }: SheetsViewProps) {
         </AnimatePresence>
       </div>
       <div className="flex h-8 shrink-0 items-center gap-2 border-slate-200 border-t bg-[#f8f9fa] px-3">
-        <span className="rounded-t-md border-[#188038] border-b-2 bg-white px-3 py-1 font-semibold text-[#188038]">
-          {scene.tab}
-        </span>
+        <AnimatePresence initial={false}>
+          {(scene.tabs ?? [scene.tab]).map((tab) => (
+            <motion.span
+              key={tab}
+              layout
+              initial={{ opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              className={cn(
+                "rounded-t-md px-3 py-1 font-semibold",
+                tab === scene.tab
+                  ? "border-[#188038] border-b-2 bg-white text-[#188038]"
+                  : "text-slate-600",
+              )}
+            >
+              {tab}
+            </motion.span>
+          ))}
+        </AnimatePresence>
       </div>
     </div>
   );

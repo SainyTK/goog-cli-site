@@ -15,13 +15,17 @@ export const README_SETUP_URL = `${REPO_URL}#google-cloud-console-setup-guide`;
 
 export const VISION_URL = `${REPO_URL}/blob/main/VISION.md`;
 
+export const RELEASE_NOTES_PATH = "/releases/";
+
+export const RELEASE_NOTES_LABEL = "Release notes";
+
 export const NAV_LINKS: NavLink[] = [
-  { href: "#accounts", label: "Accounts" },
-  { href: "#demos", label: "Demos" },
-  { href: "#apps", label: "Apps" },
-  { href: "#agents", label: "Agents" },
-  { href: "#whats-new", label: "What's new" },
-  { href: "#install", label: "Install" },
+  { href: "/#accounts", label: "Accounts" },
+  { href: "/#demos", label: "Demos" },
+  { href: "/#apps", label: "Apps" },
+  { href: "/#agents", label: "Agents" },
+  { href: RELEASE_NOTES_PATH, label: RELEASE_NOTES_LABEL },
+  { href: "/#install", label: "Install" },
 ];
 
 export const INSTALL_OPTIONS: InstallOption[] = [

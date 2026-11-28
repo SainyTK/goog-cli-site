@@ -1,9 +1,15 @@
 import { GoogMark } from "@/components/brand";
-import { RELEASES_URL, REPO_URL, SITE_NAME, VISION_URL } from "@/constants";
+import {
+  RELEASE_NOTES_LABEL,
+  RELEASE_NOTES_PATH,
+  REPO_URL,
+  SITE_NAME,
+  VISION_URL,
+} from "@/constants";
 
 const FOOTER_LINKS = [
   { href: REPO_URL, label: "GitHub" },
-  { href: RELEASES_URL, label: "Releases" },
+  { href: RELEASE_NOTES_PATH, label: RELEASE_NOTES_LABEL },
   { href: VISION_URL, label: "Vision" },
 ];
 

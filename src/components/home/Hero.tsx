@@ -1,9 +1,11 @@
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 import { SkyBackdrop } from "@/components/brand";
 import { buttonVariants } from "@/components/ui/button";
-import { LATEST_RELEASE, RELEASES_URL } from "@/constants";
+import { LATEST_RELEASE, RELEASE_NOTES_PATH } from "@/constants";
 import { cn } from "@/lib/utils";
+import { releasePath } from "@/utils";
 import { InstallCard } from "./InstallCard";
 
 export function Hero() {
@@ -14,16 +16,16 @@ export function Hero() {
     >
       <SkyBackdrop />
       <div className="relative mx-auto flex max-w-3xl flex-col items-center px-5 text-center">
-        <a
-          href={`${RELEASES_URL}/tag/${LATEST_RELEASE.version}`}
+        <Link
+          href={releasePath(RELEASE_NOTES_PATH, LATEST_RELEASE.version)}
           className="mb-6 inline-flex items-center gap-2 rounded-full bg-white/70 py-1 pr-3 pl-1 font-bold text-foreground/80 text-xs shadow-clay-sm backdrop-blur transition-colors hover:bg-white"
         >
           <span className="rounded-full bg-primary px-2 py-0.5 text-white">
             {LATEST_RELEASE.version}
           </span>
-          {LATEST_RELEASE.headline}
+          {LATEST_RELEASE.title}
           <ArrowRight className="size-3.5" />
-        </a>
+        </Link>
         <h1 className="text-balance font-black text-4xl text-foreground tracking-tight sm:text-6xl">
           Google Workspace from your terminal
         </h1>

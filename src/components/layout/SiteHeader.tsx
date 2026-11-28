@@ -8,7 +8,7 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-white/40 border-b bg-white/55 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-6 px-5">
-        <a href="#top" className="flex items-center gap-2.5">
+        <a href="/" className="flex items-center gap-2.5">
           <GoogMark className="h-7 w-auto" />
           <span className="font-extrabold text-xl tracking-tight">
             {SITE_NAME}

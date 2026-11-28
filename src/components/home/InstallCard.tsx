@@ -1,8 +1,8 @@
 "use client";
 
+import { CommandLine } from "@/components/code";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { INSTALL_OPTIONS } from "@/constants";
-import { CommandLine } from "./CommandLine";
 
 export function InstallCard() {
   return (
