@@ -34,7 +34,6 @@ export type NavLink = {
   label: string;
 };
 
-export type SetupStep = {
-  title: string;
-  command: string;
-};
+export type SetupStep =
+  | { title: string; command: string }
+  | { title: string; body: string; link: NavLink };

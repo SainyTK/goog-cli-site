@@ -1,4 +1,5 @@
 import type { InstallOption, NavLink, SetupStep } from "@/types";
+import { SETUP_GUIDE_PATH } from "./setup-guide";
 
 export const SITE_NAME = "goog";
 
@@ -47,6 +48,11 @@ export const INSTALL_OPTIONS: InstallOption[] = [
 ];
 
 export const SETUP_STEPS: SetupStep[] = [
+  {
+    title: "Set up Google Cloud",
+    body: "Create the OAuth app goog signs in with, in your own Google Cloud project.",
+    link: { href: SETUP_GUIDE_PATH, label: "Open the setup guide" },
+  },
   {
     title: "Add your OAuth app",
     command:
