@@ -6,6 +6,7 @@ export {
   PROBE_REASON_LABELS,
 } from "./accounts";
 export { AGENT_TRAITS } from "./agents";
+export { CLOUDFLARE_ANALYTICS_TOKEN, CLOUDFLARE_BEACON_URL } from "./analytics";
 export { APP_HOSTS, APP_NAMES, WORKSPACE_APPS } from "./apps";
 export { GOOGLE_COLORS, TERMINAL_COLORS } from "./colors";
 export { MULTI_ACCOUNT_DEMO, SHOWCASE_DEMOS } from "./demos";

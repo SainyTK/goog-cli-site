@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { JetBrains_Mono, Nunito } from "next/font/google";
+import { CloudflareAnalytics } from "@/components/analytics";
 import { SiteFooter, SiteHeader } from "@/components/layout";
 import { rootMetadata } from "@/lib/metadata";
 import "./globals.css";
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />
+        <CloudflareAnalytics />
       </body>
     </html>
   );
