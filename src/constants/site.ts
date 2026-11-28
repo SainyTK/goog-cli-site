@@ -11,8 +11,6 @@ export const REPO_URL = "https://github.com/SainyTK/goog-cli";
 
 export const RELEASES_URL = `${REPO_URL}/releases`;
 
-export const README_SETUP_URL = `${REPO_URL}#google-cloud-console-setup-guide`;
-
 export const VISION_URL = `${REPO_URL}/blob/main/VISION.md`;
 
 export const RELEASE_NOTES_PATH = "/releases/";
@@ -51,7 +49,8 @@ export const INSTALL_OPTIONS: InstallOption[] = [
 export const SETUP_STEPS: SetupStep[] = [
   {
     title: "Add your OAuth app",
-    command: "goog auth setup --client-secret-file client_secret.json",
+    command:
+      "goog auth setup --client-secret-file ~/Downloads/client_secret_*.json",
   },
   {
     title: "Log in to each account once",

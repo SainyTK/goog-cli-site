@@ -21,6 +21,13 @@ export type {
   VisibleEntry,
 } from "./demo";
 export type {
+  GoogleApi,
+  GuideAction,
+  GuideImage,
+  GuideLink,
+  GuideStep,
+} from "./guide";
+export type {
   CalendarEvent,
   CalendarScene,
   DocBlock,

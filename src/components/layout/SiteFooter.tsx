@@ -3,12 +3,15 @@ import {
   RELEASE_NOTES_LABEL,
   RELEASE_NOTES_PATH,
   REPO_URL,
+  SETUP_GUIDE_LABEL,
+  SETUP_GUIDE_PATH,
   SITE_NAME,
   VISION_URL,
 } from "@/constants";
 
 const FOOTER_LINKS = [
   { href: REPO_URL, label: "GitHub" },
+  { href: SETUP_GUIDE_PATH, label: SETUP_GUIDE_LABEL },
   { href: RELEASE_NOTES_PATH, label: RELEASE_NOTES_LABEL },
   { href: VISION_URL, label: "Vision" },
 ];

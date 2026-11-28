@@ -1,7 +1,8 @@
+import Link from "next/link";
 import { SkyBackdrop } from "@/components/brand";
 import { CommandLine } from "@/components/code";
 import { Section } from "@/components/layout";
-import { README_SETUP_URL, SETUP_STEPS } from "@/constants";
+import { SETUP_GUIDE_PATH, SETUP_STEPS } from "@/constants";
 import { InstallCard } from "./InstallCard";
 
 export function GetStartedSection() {
@@ -32,12 +33,12 @@ export function GetStartedSection() {
           ))}
           <p className="text-center font-semibold text-foreground/75">
             New to Google Cloud?{" "}
-            <a
-              href={README_SETUP_URL}
+            <Link
+              href={SETUP_GUIDE_PATH}
               className="text-foreground underline underline-offset-4"
             >
               Create your OAuth app step by step
-            </a>
+            </Link>
           </p>
         </div>
       </Section>
