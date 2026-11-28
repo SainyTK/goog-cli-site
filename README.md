@@ -1,6 +1,6 @@
 # goog-cli-site
 
-The homepage for [goog](https://github.com/SainyTK/goog-cli), the open-source CLI for Google Workspace.
+The website for [goog](https://github.com/SainyTK/goog-cli), the open-source CLI for Google Workspace, served at [goog.sainytk.com](https://goog.sainytk.com).
 
 Built with Next.js, shadcn/ui, Tailwind CSS and Motion.
 The terminal and Google Workspace demos are drawn in HTML and animated from scripted timelines in `src/constants/demos`.
@@ -25,4 +25,5 @@ pnpm format
 pnpm build
 ```
 
-The site is a static export, written to `out/`, that any static host can serve.
+The site is a static export, written to `out/`.
+Pushing to `main` builds it and deploys it to GitHub Pages through `.github/workflows/deploy.yml`.
