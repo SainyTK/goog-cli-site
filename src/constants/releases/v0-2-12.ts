@@ -17,5 +17,5 @@ export const V0_2_12: Release = {
       ],
     },
   ],
-  demo: SHEETS_COPY_TAB_DEMO,
+  demos: [SHEETS_COPY_TAB_DEMO],
 };

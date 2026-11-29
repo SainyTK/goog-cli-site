@@ -27,5 +27,5 @@ export const V0_2_13: Release = {
       ],
     },
   ],
-  demo: CREATE_IN_FOLDER_DEMO,
+  demos: [CREATE_IN_FOLDER_DEMO],
 };

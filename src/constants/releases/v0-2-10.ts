@@ -27,5 +27,5 @@ export const V0_2_10: Release = {
       commands: ["goog drive revisions FILE_ID"],
     },
   ],
-  demo: DRIVE_UPDATE_DEMO,
+  demos: [DRIVE_UPDATE_DEMO],
 };

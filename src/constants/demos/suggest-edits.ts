@@ -105,7 +105,7 @@ export const SUGGEST_EDITS_DEMO: DemoScript = {
     {
       entry: {
         kind: "tool",
-        command: `goog docs comment-create ${DOC_ID} --text "Can you confirm this against the finance close?" --quote "$4.2M" --mention dana@acme.com`,
+        command: `goog docs comment-create ${DOC_ID} --text "Can you confirm this against the finance close?" --quote '$4.2M' --mention dana@acme.com`,
         output: [
           '{"id":"AAAB3kQ9xLc","content":"Can you confirm this against the finance close?"}',
         ],

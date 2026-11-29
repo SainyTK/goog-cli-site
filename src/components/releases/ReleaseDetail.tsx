@@ -1,6 +1,5 @@
 import { ArrowLeft } from "lucide-react";
 import Link from "next/link";
-import { DemoPlayer } from "@/components/demo";
 import { GitHubIcon, PageHero } from "@/components/layout";
 import {
   RELEASE_NOTES_LABEL,
@@ -10,6 +9,7 @@ import {
 import type { Release } from "@/types";
 import { ReleaseApps } from "./ReleaseApps";
 import { ReleaseChangeItem } from "./ReleaseChangeItem";
+import { ReleaseDemos } from "./ReleaseDemos";
 import { ReleaseMeta } from "./ReleaseMeta";
 import { ReleaseNav } from "./ReleaseNav";
 
@@ -39,11 +39,7 @@ export function ReleaseDetail({ release }: ReleaseDetailProps) {
         </div>
       </PageHero>
       <div className="mx-auto flex max-w-5xl flex-col gap-6 px-5 py-14 sm:py-20">
-        {release.demo && (
-          <div className="rounded-3xl bg-linear-to-b from-sky-mid/60 to-sky-low p-3 shadow-card sm:p-5">
-            <DemoPlayer script={release.demo} />
-          </div>
-        )}
+        {release.demos && <ReleaseDemos demos={release.demos} />}
         <div className="mx-auto flex w-full max-w-3xl flex-col gap-5">
           {release.changes.map((change) => (
             <ReleaseChangeItem key={change.title} change={change} />

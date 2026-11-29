@@ -51,5 +51,5 @@ export const V0_2_0: Release = {
       ],
     },
   ],
-  demo: SHEETS_APPEND_DEMO,
+  demos: [SHEETS_APPEND_DEMO],
 };

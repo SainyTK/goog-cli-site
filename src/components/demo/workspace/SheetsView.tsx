@@ -1,6 +1,7 @@
 import { AnimatePresence, motion } from "motion/react";
 import { cn } from "@/lib/utils";
 import type { SheetsScene } from "@/types";
+import { SheetChartCard } from "./SheetChartCard";
 
 const COLUMN_LETTERS = ["A", "B", "C", "D", "E", "F"];
 const HIGHLIGHT_FILL = "#d6f5df";
@@ -11,7 +12,12 @@ type SheetsViewProps = {
 };
 
 export function SheetsView({ scene }: SheetsViewProps) {
-  const gridTemplate = `2.25rem repeat(${scene.columns.length}, minmax(0, 1fr))`;
+  const blankLetters = scene.chart
+    ? COLUMN_LETTERS.slice(scene.columns.length)
+    : [];
+  const columnCount = scene.columns.length + blankLetters.length;
+  const gridTemplate = `2.25rem repeat(${columnCount}, minmax(0, 1fr))`;
+  const chartLeft = `calc(2.25rem + (100% - 2.25rem) * ${scene.columns.length / columnCount} + 0.5rem)`;
   return (
     <div className="flex h-full flex-col bg-white text-[11px]">
       <div className="flex h-8 shrink-0 items-center gap-2 border-slate-200 border-b px-3 text-slate-500">
@@ -19,7 +25,7 @@ export function SheetsView({ scene }: SheetsViewProps) {
         <span className="h-4 w-px bg-slate-200" />
         <span className="truncate text-slate-700">{scene.columns[0]}</span>
       </div>
-      <div className="min-h-0 flex-1 overflow-hidden">
+      <div className="relative min-h-0 flex-1 overflow-hidden">
         <div
           className="grid bg-[#f8f9fa] text-slate-500"
           style={{ gridTemplateColumns: gridTemplate }}
@@ -31,6 +37,14 @@ export function SheetsView({ scene }: SheetsViewProps) {
               className="border-slate-200 border-r border-b py-1 text-center"
             >
               {COLUMN_LETTERS[index]}
+            </span>
+          ))}
+          {blankLetters.map((letter) => (
+            <span
+              key={letter}
+              className="border-slate-200 border-r border-b py-1 text-center"
+            >
+              {letter}
             </span>
           ))}
         </div>
@@ -46,6 +60,9 @@ export function SheetsView({ scene }: SheetsViewProps) {
             >
               {column}
             </motion.span>
+          ))}
+          {blankLetters.map((letter) => (
+            <span key={letter} className="border-slate-200 border-r border-b" />
           ))}
         </div>
         <AnimatePresence initial={false}>
@@ -89,9 +106,27 @@ export function SheetsView({ scene }: SheetsViewProps) {
                   </motion.span>
                 );
               })}
+              {blankLetters.map((letter) => (
+                <span
+                  key={letter}
+                  className="border-slate-200 border-r border-b"
+                />
+              ))}
             </motion.div>
           ))}
         </AnimatePresence>
+        {scene.chart && (
+          <div
+            className="absolute top-8 right-2 bottom-2 flex items-start"
+            style={{ left: chartLeft }}
+          >
+            <SheetChartCard
+              chart={scene.chart}
+              columns={scene.columns}
+              rows={scene.rows}
+            />
+          </div>
+        )}
       </div>
       <div className="flex h-8 shrink-0 items-center gap-2 border-slate-200 border-t bg-[#f8f9fa] px-3">
         <AnimatePresence initial={false}>

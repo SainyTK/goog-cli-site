@@ -26,5 +26,5 @@ export const V0_2_11: Release = {
       ],
     },
   ],
-  demo: MAIL_DRAFT_EDIT_DEMO,
+  demos: [MAIL_DRAFT_EDIT_DEMO],
 };

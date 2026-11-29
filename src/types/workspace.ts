@@ -6,6 +6,7 @@ export type MailItem = {
   subject: string;
   snippet: string;
   time: string;
+  labels?: string[];
   highlighted?: boolean;
 };
 
@@ -17,7 +18,12 @@ export type MailDraft = {
   attachments: string[];
 };
 
-export type DocMark = "inserted" | "deleted" | "commented";
+export type DocMark =
+  | "inserted"
+  | "deleted"
+  | "commented"
+  | "replaced"
+  | "bold";
 
 export type DocSegment = {
   text: string;
@@ -32,11 +38,24 @@ export type DocBlock = {
   segments: DocSegment[];
 };
 
+export type DocTab = {
+  id: string;
+  title: string;
+  level: number;
+};
+
 export type DocCard = {
   id: string;
   kind: "suggestion" | "comment";
   author: string;
   body: string;
+};
+
+export type SheetChart = {
+  id: string;
+  title: string;
+  categoryColumn: number;
+  seriesColumns: number[];
 };
 
 export type SheetRow = {
@@ -78,6 +97,7 @@ type SceneBase = {
 export type GmailScene = SceneBase & {
   app: "gmail";
   label: string;
+  userLabels?: string[];
   messages: MailItem[];
   draft?: MailDraft;
 };
@@ -85,6 +105,8 @@ export type GmailScene = SceneBase & {
 export type DocsScene = SceneBase & {
   app: "docs";
   title: string;
+  tabs?: DocTab[];
+  tab?: string;
   blocks: DocBlock[];
   cards: DocCard[];
 };
@@ -97,6 +119,7 @@ export type SheetsScene = SceneBase & {
   columns: string[];
   rows: SheetRow[];
   boldHeader?: boolean;
+  chart?: SheetChart;
 };
 
 export type CalendarScene = SceneBase & {

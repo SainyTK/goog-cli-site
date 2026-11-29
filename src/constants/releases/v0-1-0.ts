@@ -33,5 +33,5 @@ export const V0_1_0: Release = {
       ],
     },
   ],
-  demo: MULTI_ACCOUNT_DEMO,
+  demos: [MULTI_ACCOUNT_DEMO],
 };

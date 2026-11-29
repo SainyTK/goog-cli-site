@@ -25,5 +25,5 @@ export const V0_2_14: Release = {
       commands: ["goog drive info FILE_ID"],
     },
   ],
-  demo: DRIVE_FIND_FOLDERS_DEMO,
+  demos: [DRIVE_FIND_FOLDERS_DEMO],
 };

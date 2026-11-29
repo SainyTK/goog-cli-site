@@ -38,5 +38,5 @@ export const V0_2_7: Release = {
       body: "Every command now prints a notice on stderr when a newer release is out.",
     },
   ],
-  demo: DRIVE_CONVERT_DEMO,
+  demos: [DRIVE_CONVERT_DEMO],
 };

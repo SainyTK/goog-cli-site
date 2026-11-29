@@ -17,8 +17,12 @@ import { V0_2_13 } from "./v0-2-13";
 import { V0_2_14 } from "./v0-2-14";
 import { V0_2_15 } from "./v0-2-15";
 import { V0_2_16 } from "./v0-2-16";
+import { V0_2_17 } from "./v0-2-17";
+import { V0_2_18 } from "./v0-2-18";
 
 export const RELEASES: Release[] = [
+  V0_2_18,
+  V0_2_17,
   V0_2_16,
   V0_2_15,
   V0_2_14,

@@ -41,10 +41,12 @@ export function ReleaseCard({ release }: ReleaseCardProps) {
           Read more
           <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
         </span>
-        {release.demo && (
+        {release.demos && (
           <span className="flex items-center gap-1.5 text-muted-foreground">
             <Play className="size-3.5 fill-current" />
-            Demo
+            {release.demos.length > 1
+              ? `${release.demos.length} demos`
+              : "Demo"}
           </span>
         )}
       </div>

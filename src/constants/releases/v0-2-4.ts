@@ -37,5 +37,5 @@ export const V0_2_4: Release = {
       ],
     },
   ],
-  demo: INBOX_TO_DOC_DEMO,
+  demos: [INBOX_TO_DOC_DEMO],
 };

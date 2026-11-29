@@ -20,7 +20,7 @@ export type Release = {
   title: string;
   summary: string;
   changes: ReleaseChange[];
-  demo?: DemoScript;
+  demos?: DemoScript[];
 };
 
 export type AgentTrait = {

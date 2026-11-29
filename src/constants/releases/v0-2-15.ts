@@ -30,10 +30,10 @@ export const V0_2_15: Release = {
       title: "Comments anchored to text",
       body: "docs comment-create highlights the quoted text and puts the comment card beside it, like a comment added in the editor. Pick the anchor by quote, index range, entry, or page and line.",
       commands: [
-        'goog docs comment-create DOCUMENT_ID --text "Can you confirm this?" --quote "$4.2M" --mention reviewer@example.com',
+        `goog docs comment-create DOCUMENT_ID --text "Can you confirm this?" --quote '$4.2M' --mention reviewer@example.com`,
         'goog docs comment-create DOCUMENT_ID --deleted "Prices were listed here." --text "Moved to the appendix." --quote "Pricing moved to the appendix."',
       ],
     },
   ],
-  demo: SUGGEST_EDITS_DEMO,
+  demos: [SUGGEST_EDITS_DEMO],
 };
