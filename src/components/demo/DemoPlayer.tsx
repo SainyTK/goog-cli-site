@@ -24,7 +24,7 @@ export function DemoPlayer({ script, showAccounts = false }: DemoPlayerProps) {
           {showAccounts && (
             <AccountRail probe={frame.probe} probeKey={frame.probeKey} />
           )}
-          <div className="h-80 min-h-0 lg:h-auto lg:flex-1">
+          <div className="h-96 min-h-0 lg:h-auto lg:flex-1">
             <WorkspaceView scene={frame.scene} />
           </div>
         </div>

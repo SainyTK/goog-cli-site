@@ -16,7 +16,7 @@ export function ReleaseCard({ release }: ReleaseCardProps) {
       href={releasePath(RELEASE_NOTES_PATH, release.version)}
       className="group block rounded-3xl bg-white p-6 shadow-card transition-transform hover:-translate-y-0.5 sm:p-7"
     >
-      <div className="flex items-start gap-4">
+      <div className="flex flex-col items-start gap-3 sm:flex-row sm:gap-4">
         <ReleaseApps apps={release.apps} />
         <div className="min-w-0 flex-1">
           <ReleaseMeta release={release} />
